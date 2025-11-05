@@ -1,0 +1,457 @@
+:root {
+    --primary-color: #2B5876;
+    --secondary-color: #4E4376;
+    --text-color: #333;
+    --light-text: #fff;
+    --background-color: #f5f5f5;
+    --section-padding: 80px 0;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: var(--text-color);
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 40px;
+}
+
+.header {
+    background: linear-gradient(to right, var(--primary-color), var(--secondary-color));
+    padding: 20px 0;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+}
+
+.nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 40px;
+}
+
+.logo {
+    color: var(--light-text);
+    font-size: 2rem;
+    font-weight: bold;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+    margin: 0;
+    padding: 0;
+    align-items: center;
+    margin-left: auto; /* Move os links para a direita */
+}
+
+.nav-links li:last-child {
+    margin-left: 10px;
+}
+
+.nav-links li:last-child a {
+    padding: 5px 15px;
+    border: 1px solid var(--light-text);
+    border-radius: 4px;
+}
+   
+
+.nav-links li:last-child {
+    margin-left: auto;
+
+}
+
+.nav-links a {
+    color: var(--light-text);
+    text-decoration: none;
+    font-weight: 500;
+    transition: opacity 0.3s;
+}
+
+.nav-links a:hover {
+    opacity: 0.8;
+}
+
+/* Hero Section */
+.hero-section {
+    background: linear-gradient(rgba(43, 88, 118, 0.9), rgba(78, 67, 118, 0.9));
+    color: var(--light-text);
+    padding: 200px 0 100px;
+    text-align: center;
+}
+
+.hero-section h1 {
+    font-size: 3rem;
+    margin-bottom: 20px;
+}
+
+.hero-section h2 {
+    font-size: 1.5rem;
+    margin-bottom: 30px;
+    opacity: 0.9;
+}
+
+/* Experience Section */
+.experience-section {
+    padding: var(--section-padding);
+    background-color: var(--background-color);
+}
+
+.experience-card {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    margin-top: 30px;
+}
+
+.experience-card h3 {
+    color: var(--primary-color);
+    margin-bottom: 10px;
+}
+
+.period {
+    color: #666;
+    font-style: italic;
+    margin-bottom: 15px;
+}
+
+/* Skills Section */
+.skills-section {
+    padding: var(--section-padding);
+}
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.skill-category {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.skill-category h3 {
+    color: var(--primary-color);
+    margin-bottom: 20px;
+}
+
+.skill-category ul {
+    list-style: none;
+}
+
+.skill-category li {
+    margin-bottom: 10px;
+    padding-left: 20px;
+    position: relative;
+}
+
+.skill-category li::before {
+    content: '▹';
+    color: var(--primary-color);
+    position: absolute;
+    left: 0;
+}
+
+/* Contact Section */
+.contact-section {
+    padding: var(--section-padding);
+    background-color: var(--background-color);
+}
+
+.contact-info {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    margin-top: 30px;
+}
+
+.contact-info p {
+    margin-bottom: 15px;
+}
+
+.nav-buttons {
+    display: flex;
+    gap: 15px;
+    margin-left: 30px;
+}
+
+.nav-button {
+    padding: 8px 16px;
+    border-radius: 5px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    background: transparent;
+    border: 1px solid var(--light-text);
+    color: var(--light-text);
+    cursor: pointer;
+}
+
+.nav-button:hover {
+    background: var(--light-text);
+    color: var(--primary-color);
+}
+
+.linkedin-link {
+    display: inline-block;
+    background: var(--primary-color);
+    color: var(--light-text);
+    padding: 12px 24px;
+    border-radius: 5px;
+    text-decoration: none;
+    margin-top: 20px;
+    transition: background-color 0.3s;
+    font-weight: 500;
+}
+
+.linkedin-link:hover {
+    background: var(--secondary-color);
+}
+
+/* Remover o estilo antigo do botão LinkedIn */
+.linkedin-link {
+    display: none;
+}
+
+@media screen and (max-width: 768px) {
+    .nav-buttons {
+        flex-direction: column;
+        margin-left: 0;
+        align-items: center;
+        margin-top: 20px;
+    }
+}
+
+.nav-links a {
+    color: var(--light-text);
+    text-decoration: none;
+    font-weight: 500;
+    transition: opacity 0.3s;
+}
+
+.nav-links a:hover {
+    opacity: 0.8;
+}
+
+/* Hero Section */
+.hero-section {
+    background: linear-gradient(rgba(43, 88, 118, 0.9), rgba(78, 67, 118, 0.9));
+    color: var(--light-text);
+    padding: 200px 0 100px;
+    text-align: center;
+}
+
+.hero-section h1 {
+    font-size: 3rem;
+    margin-bottom: 20px;
+}
+
+.hero-section h2 {
+    font-size: 1.5rem;
+    margin-bottom: 30px;
+    opacity: 0.9;
+}
+
+/* Experience Section */
+.experience-section {
+    padding: var(--section-padding);
+    background-color: var(--background-color);
+}
+
+.experience-card {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    margin-top: 30px;
+}
+
+.experience-card h3 {
+    color: var(--primary-color);
+    margin-bottom: 10px;
+}
+
+.period {
+    color: #666;
+    font-style: italic;
+    margin-bottom: 15px;
+}
+
+/* Projects Section */
+.projects-section {
+    padding: var(--section-padding);
+}
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.project-card {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+}
+
+.project-card h3 {
+    color: var(--primary-color);
+    margin-bottom: 10px;
+}
+
+.project-type {
+    color: #666;
+    font-style: italic;
+    margin-bottom: 15px;
+}
+
+.project-links {
+    display: flex;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.project-link {
+    display: inline-block;
+    padding: 8px 20px;
+    background: var(--primary-color);
+    color: var(--light-text);
+    text-decoration: none;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+.project-link:hover {
+    background: var(--secondary-color);
+}
+
+/* Footer */
+.footer {
+    background: var(--primary-color);
+    color: var(--light-text);
+    padding: 20px 0;
+    text-align: center;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .nav-links {
+        display: none;
+    }
+    
+    .burger {
+        display: none;
+        cursor: pointer;
+    }
+    
+    .burger div {
+        width: 25px;
+        height: 3px;
+        background-color: var(--light-text);
+        margin: 5px;
+        transition: all 0.3s ease;
+    }
+    
+    @media screen and (max-width: 768px) {
+        .burger {
+            display: block;
+        }
+    
+        .nav-links {
+            position: fixed;
+            
+            top: 70px;
+            height: calc(100vh - 70px);
+            background: var(--primary-color);
+            flex-direction: column;
+            align-items: center;
+            justify-content: flex-start;
+            padding-top: 50px;
+            width: 100%;
+            transition: right 0.5s ease;
+        }
+    
+        .nav-links.nav-active {
+            right: 0;
+        }
+    
+        .nav-links li {
+            opacity: 0;
+            animation: navLinkFade 0.5s ease forwards;
+        }
+    }
+    
+    @keyframes navLinkFade {
+        from {
+            opacity: 0;
+            transform: translateX(50px);
+        }
+        to {
+            opacity: 1;
+            transform: translateX(0);
+        }
+    }
+    
+    /* Estilos para o contador de skills */
+    .skill-counter {
+        font-size: 0.8em;
+        color: var(--primary-color);
+        margin-left: 10px;
+        padding: 2px 8px;
+        background: rgba(43, 88, 118, 0.1);
+        border-radius: 12px;
+    }
+    
+    /* Transições suaves para cards */
+    .experience-card {
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    
+    /* Efeito de destaque para links */
+    .nav-links a::after {
+        content: '';
+        display: block;
+        width: 0;
+        height: 2px;
+        background: var(--light-text);
+        transition: width 0.3s;
+    }
+    
+    .nav-links a:hover::after {
+        width: 100%;
+    }
+    
+    .hero-section h1 {
+        font-size: 2rem;
+    }
+    
+    .hero-section h2 {
+        font-size: 1.2rem;
+    }
+}
